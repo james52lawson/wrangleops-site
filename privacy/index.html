@@ -14,7 +14,7 @@
 </head>
 <body>
 <!--
-  Built by hand from docs/legal/privacy-policy.md (v1.0, published 2026-12-11 at web beta step 21). Change that
+  Built by hand from docs/legal/privacy-policy.md (v1.1, 2026-12-11: published at web beta step 21, crash reports added at step 22). Change that
   file first, then this page to match, and set a new effective date for any change a reader would care about.
   The notes in italics there stay out of this page.
 -->
@@ -55,7 +55,7 @@
   <p><strong>Daily scene picks.</strong> Each daily scene shows what share of parents picked each answer. To count them, each pick is saved with the scene, the moment, the answer and a random ID the app makes on your device. That random ID isn't your account's ID, and it has no name or email.</p>
   <p><strong>Usage counts.</strong> We count a fixed list of things you do in the app, to see which parts work and where people stop. The list: opening the app (once a day), reaching each onboarding screen, finishing onboarding, signing up or skipping it, starting or finishing a lesson, starting a checkpoint and how it ended (passed, not yet or skipped), starting or finishing the daily scene, seeing the plan screen, tapping a reminder, and your answer when Home asks "Did you try it?" the day after a lesson (yes and it went well, yes and it was hard, or not yet). Each count can carry one short label, like which lesson or which onboarding screen it was. The app version and the time are saved with it. Each count is saved with your account's ID, so we can see where people stop. The count itself has no name or email in it, but if you've signed up, your account has your email. A count never includes your kids' ages, your answers in onboarding, or which answer you picked in a lesson or the daily scene. The counts stay in our own database, and no analytics company gets them.</p>
   <p>To turn this off, go to <strong>Settings → Share usage counts</strong>. It's on unless you turn it off. Turning it off stops new counts and drops any still waiting on your device. The ones already in our database stay until they're 12 months old or you delete your account.</p>
-  <!-- Crash reports: left out until web beta step 22 turns Sentry on (docs/legal/privacy-policy.md). -->
+  <p><strong>Crash reports.</strong> If the app crashes or hits an error, a report goes to Sentry, our error-reporting service. It has the app version, whether it came from the website or the Android app, where the code went wrong and, in the Android app, the kind of phone and its operating system. Sentry works out a rough location (country and city) from the connection, and we don't keep your IP address. A report never includes anything you typed, your answers or your progress.</p>
   <p><strong>Feedback you send.</strong> <strong>Settings → Send feedback</strong> opens an email to <a href="mailto:wrangleops@bossaroo.com">wrangleops@bossaroo.com</a> in your own email app. It fills in the app's version and whether you're on the website or the Android app, and nothing else. What you write, and your email address, reach us like any email. We use it only to fix and improve the app, and keep it until we've dealt with it.</p>
   <p><strong>Technical logs.</strong> The services we use keep standard records, like IP addresses, the browser you use and the times of requests, to keep things secure and running. That includes Expo, which hosts the app on the web, and GitHub, which hosts this website.</p>
 
@@ -92,7 +92,8 @@
     <li><strong>Resend:</strong> sending sign-in codes. Where: the United States (North Virginia)</li>
     <li><strong>Expo:</strong> hosting the app on the web. Where: Expo's own policy applies.</li>
     <li><strong>GitHub:</strong> hosting this website, wrangleops.com. Where: GitHub's own policy applies.</li>
-    <li><strong>ImprovMX:</strong> passing emails sent to wrangleops@bossaroo.com on to our inbox. Where: ImprovMX's own policy applies</li>
+    <li><strong>ImprovMX:</strong> passing emails sent to wrangleops@bossaroo.com on to our inbox. Where: ImprovMX's own policy applies.</li>
+    <li><strong>Sentry:</strong> crash and error reports. Where: the United States.</li>
   </ul>
   <p>Your data may be stored and processed outside Canada, in the United States.</p>
 
@@ -100,6 +101,7 @@
   <ul>
     <li><strong>Your account and progress</strong> stay until you delete your account. An account that never signs up is kept the same way.</li>
     <li><strong>Usage counts</strong> are deleted after 12 months, or sooner if you delete your account.</li>
+    <li><strong>Crash reports</strong> are deleted by Sentry after 30 days.</li>
     <li><strong>Daily scene picks</strong> aren't linked to your account, so they stay, as part of the totals.</li>
     <li><strong>What stays in your browser or on your phone</strong> stays until you delete your account, sign out, clear the site's data or uninstall the app.</li>
   </ul>
