@@ -137,6 +137,31 @@ strong { font-weight: 700; }
 .dot.lavender { background: var(--lavender); }
 .steps p { margin: 3px 0 0; }
 
+/* The science: one real lesson, then what the ratings mean. The pills are the app's colors. */
+.card p { margin: 0 0 14px; }
+.card .steps p { margin: 3px 0 0; }
+.card h3 { font-size: 18px; margin: 20px 0 10px; }
+.example { padding: 16px; border: 2px solid var(--ink); border-radius: 16px; background: var(--paper); }
+.example-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.example dl { margin: 0; }
+.example dt { font-weight: 700; font-size: 15px; color: var(--muted); }
+.example dd { margin: 0 0 12px; }
+.example dd:last-child { margin-bottom: 0; }
+.rating {
+  display: inline-block;
+  padding: 1px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 15px;
+}
+.rating.strong { background: var(--mint); }
+.rating.moderate { background: var(--sky); }
+.rating.limited { background: var(--line); }
+.ratings { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.ratings .rating { margin-right: 6px; }
+.card .note { margin: 18px 0 0; }
+
 .facts { margin: 28px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .facts li { padding-left: 22px; position: relative; }
 .facts li::before {
