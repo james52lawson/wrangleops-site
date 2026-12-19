@@ -1,9 +1,10 @@
 /*
-  wrangleops.com: the home page and the privacy policy. Plain CSS, no build step.
+  raisaroo.app: the home page and the privacy policy. Plain CSS, no build step.
   The app's "Corner office" colors and its sticker look (app/src/constants/theme.ts): warm paper,
   white cards with a navy ink outline and a hard shadow, a coral button with ink on it.
   Outfit is served from fonts/ (SIL Open Font License, see fonts/OFL-Outfit.txt). The wordmark is
   Bagel Fat One drawn into wordmark.png, so the page loads no 1.5 MB font and calls no font service.
+  Its widths keep the letters the size "Wrangle Ops" had (it was 260, 170 and 320 wide).
 */
 
 @font-face {
@@ -72,7 +73,7 @@ strong { font-weight: 700; }
   border-radius: 26px;
   box-shadow: var(--shadow);
 }
-.wordmark { display: block; width: 260px; max-width: 100%; height: auto; }
+.wordmark { display: block; width: 184px; max-width: 100%; height: auto; }
 
 .lede h1 { font-size: 30px; font-weight: 700; margin-bottom: 14px; }
 .lede p { margin: 0 0 14px; }
@@ -189,7 +190,7 @@ footer a { color: var(--ink); }
 /* The privacy policy. */
 .top { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; text-decoration: none; }
 .top img.icon-small { width: 44px; height: 44px; border: 2px solid var(--ink); border-radius: 12px; }
-.top img.wordmark { width: 170px; }
+.top img.wordmark { width: 120px; }
 
 .policy h1 { font-size: 30px; margin-bottom: 8px; }
 .policy h2 { font-size: 22px; margin: 34px 0 10px; }
@@ -225,7 +226,7 @@ footer a { color: var(--ink); }
   main { padding: 72px 24px 40px; }
   .brand { flex-direction: row; align-items: center; gap: 24px; }
   .icon { width: 120px; height: 120px; border-radius: 30px; }
-  .wordmark { width: 320px; }
+  .wordmark { width: 226px; }
   .try { display: inline-block; padding: 14px 28px; font-size: 19px; }
   .lede h1 { font-size: 40px; }
   .policy h1 { font-size: 36px; }
